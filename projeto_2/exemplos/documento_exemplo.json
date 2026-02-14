@@ -1,0 +1,21 @@
+{
+  "titulo": "Introdução aos Investimentos",
+  "autor": "Equipe CPA-10",
+  "data": "2024-02-14",
+  "versao": "1.0",
+  "secoes": [
+    {
+      "titulo": "O que é investimento",
+      "conteudo": "Investimento é o ato de alocar recursos financeiros com o objetivo de obter retorno no futuro. Diferente da especiulação, o investimento visa preservar o capital e gerar rendimento ao longo do tempo."
+    },
+    {
+      "titulo": "Tipos de investimento",
+      "conteudo": "Existem duas grandes categorias: renda fixa e renda variável. Na renda fixa, a rentabilidade é previsível. Na renda variável, como ações, os retornos podem variar conforme o mercado."
+    },
+    {
+      "titulo": "Diversificação",
+      "conteudo": "A diversificação consiste em distribuir os recursos entre diferentes ativos para reduzir o risco. O ditado popular 'não coloque todos os ovos na mesma cesta' ilustra bem esse principio."
+    }
+  ],
+  "resumo": "Este documento apresenta conceitos basicos sobre investimentos para iniciantes."
+}

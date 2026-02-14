@@ -1,0 +1,3 @@
+O que é o LangChain
+https://dev.to/programadriano/conhecendo-o-langchain-egk
+
